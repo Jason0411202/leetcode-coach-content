@@ -23,12 +23,13 @@
 - ❌ 在 HTML 中加入 `onclick`、`onload` 等事件 attribute
 - ❌ 寫死 hex 色碼,要用 CSS 變數
 - ❌ 第一條提示就直接洩漏解法
+- ❌ 程式碼沒轉義就放進 HTML:C++ 的 `<`、`>`、`&` 要寫成 `&lt;`、`&gt;`、`&amp;`,否則 `vector<int>` 會被當成標籤吃掉
 
 ### 要
 
 - ✅ `explanation_html`:中文重新詮釋 + 至少一段 SVG 視覺化 + 邊界情況提醒
-- ✅ `hints_html`:1~5 條,從問題重新框架 → 關鍵資料結構 → 虛擬碼骨架,逐步逼近
-- ✅ `solution_html`:完整 Python 解法 + 註解 + 程式碼走查 + 複雜度分析 + key insight
+- ✅ `hints_html`:1~5 條,從問題重新框架 → 關鍵資料結構 → C++ 程式碼骨架,逐步逼近
+- ✅ `solution_html`:完整 C++(C++17)解法 + 註解 + 程式碼走查 + 複雜度分析 + key insight,程式碼放在 `<pre><code class="language-cpp">` 裡
 - ✅ 用 CSS 變數:`--lc-primary`、`--lc-success`、`--lc-warning`、`--lc-danger`、`--lc-bg`、`--lc-text`、`--lc-border`、`--lc-muted`
 
 ### Pattern 標籤

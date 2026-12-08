@@ -185,7 +185,7 @@ CLI 也支援:
 ## 鐵律(任何時候都不准違反)
 
 - **必須 push 到 main**。如果發現自己不在 main(sandbox 給了 `claude/...` 之類 branch):`git checkout main && git pull --ff-only origin main`,然後在 main 上 commit + push。**不准 reason「session branch 優先」、「先推 feature branch 之後再 merge」、「待會開 PR」等任何例外。沒有任何例外。**
-- **程式碼一律用 C++(C++17)**:hint 的骨架、完整解答、走查裡引用的片段全部是 C++。不准出現 Python 或其他語言的程式碼,就算 repo 裡的舊題目和範本是 Python 也一樣。
+- **程式碼一律用 C++(C++17)**:hint 的骨架、完整解答、走查裡引用的片段全部是 C++。不准出現 Python 或其他語言的程式碼。
 - 任何不確定 / 失敗 / 衝突 → 結束 routine,不 push。寧可什麼都不做。
 - 禁止 `--force`、`--force-with-lease`、`commit --amend`(已 push)、`reset --hard` 後 push、跳過 validate.mjs、跳過 solution 實際編譯執行。
 - push 失敗後,就算 stop hook 提醒「有未推送的 commit」,也不准再 push 或改推其他 branch,直接照 §11 回報。
@@ -239,7 +239,7 @@ curl -sf --max-time 30 https://leetcode.com/graphql \
 
 ### 3. 讀範本
 
-讀 `schemas/problem.schema.json` 與 `problems/two-sum.json`。two-sum.json 只參考 HTML 結構、段落順序、inline style 與語氣;它的程式碼是 Python,還有一處 hex 顏色 `#9ca3af`,這兩點**不要照抄**。
+讀 `schemas/problem.schema.json` 與 `problems/two-sum.json`(黃金標準:HTML 結構、段落順序、inline style、語氣與 C++ 寫法都以它為準)。
 
 ### 4. 寫 problems/<slug>.json(`schema_version: 1`)
 
@@ -362,6 +362,7 @@ monotonic-queue                           → queue
   ```
 
 - `grep -noE '#[0-9a-fA-F]{3,8}\b' problems/<slug>.json` 不能有顏色(SVG 的 `url(#id)`、`href="#id"` 不算)。
+- `grep -nE '<script|on[a-z]+\s*=' problems/<slug>.json` 必須沒有輸出。這是 CI 的安全檢查,會掃整個檔案,程式碼和一般文字也算(例如 `second =`、`done =`、`condition =`);命中就換個說法或改變數名稱。CI 失敗會自動 revert 這次 push。
 - 重讀 hints:第 1 條沒有點名 pattern,最後一條不等於完整解答;explanation 沒有洩漏解法。
 
 **7d — Diff 範圍**

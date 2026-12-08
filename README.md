@@ -137,7 +137,7 @@ HTML 片段可含 inline `<style>` 與 inline SVG,但**不能含 `<script>`**(ex
 
 - 視覺化 SVG(viewBox 0 0 600 200,顏色用 CSS 變數)
 - 由淺入深的 3 條提示(框架 → 資料結構 → C++ 程式碼骨架)
-- 完整 C++ 解法 + 走查 + 複雜度表格 + key insight callout(新題目的程式碼一律用 C++;two-sum.json 本身還是 Python,只對齊它的結構)
+- 完整 C++ 解法 + 走查 + 複雜度表格 + key insight callout(程式碼一律用 C++)
 
 ## 授權
 

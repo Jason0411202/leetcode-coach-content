@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T13:29:54Z",
+  "updated_at": "2026-12-09T00:11:29Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -470,6 +470,18 @@
       ],
       "difficulty": "medium",
       "added_at": "2026-12-08"
+    },
+    {
+      "slug": "match-substring-after-replacement",
+      "leetcode_id": 2301,
+      "title_en": "Match Substring After Replacement",
+      "pattern": [
+        "array",
+        "hash-map",
+        "string"
+      ],
+      "difficulty": "hard",
+      "added_at": "2026-12-09"
     }
   ]
 }

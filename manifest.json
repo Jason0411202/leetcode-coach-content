@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T00:11:29Z",
+  "updated_at": "2026-12-10T00:11:35Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -482,6 +482,17 @@
       ],
       "difficulty": "hard",
       "added_at": "2026-12-09"
+    },
+    {
+      "slug": "replace-elements-in-an-array",
+      "leetcode_id": 2295,
+      "title_en": "Replace Elements in an Array",
+      "pattern": [
+        "array",
+        "hash-map"
+      ],
+      "difficulty": "medium",
+      "added_at": "2026-12-10"
     }
   ]
 }

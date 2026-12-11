@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T00:11:35Z",
+  "updated_at": "2026-12-11T00:11:52Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -493,6 +493,17 @@
       ],
       "difficulty": "medium",
       "added_at": "2026-12-10"
+    },
+    {
+      "slug": "subsequence-after-one-replacement",
+      "leetcode_id": 3983,
+      "title_en": "Subsequence After One Replacement",
+      "pattern": [
+        "two-pointers",
+        "string"
+      ],
+      "difficulty": "medium",
+      "added_at": "2026-12-11"
     }
   ]
 }

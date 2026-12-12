@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T00:11:52Z",
+  "updated_at": "2026-12-12T00:11:43Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -504,6 +504,18 @@
       ],
       "difficulty": "medium",
       "added_at": "2026-12-11"
+    },
+    {
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "leetcode_id": 3732,
+      "title_en": "Maximum Product of Three Elements After One Replacement",
+      "pattern": [
+        "array",
+        "math",
+        "greedy"
+      ],
+      "difficulty": "medium",
+      "added_at": "2026-12-12"
     }
   ]
 }

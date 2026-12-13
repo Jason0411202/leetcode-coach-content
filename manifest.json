@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T00:11:43Z",
+  "updated_at": "2026-12-13T00:11:31Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -516,6 +516,16 @@
       ],
       "difficulty": "medium",
       "added_at": "2026-12-12"
+    },
+    {
+      "slug": "replace-all-digits-with-characters",
+      "leetcode_id": 1844,
+      "title_en": "Replace All Digits with Characters",
+      "pattern": [
+        "string"
+      ],
+      "difficulty": "easy",
+      "added_at": "2026-12-13"
     }
   ]
 }

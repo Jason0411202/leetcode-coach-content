@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T00:11:59Z",
+  "updated_at": "2026-12-15T00:11:32Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -537,6 +537,18 @@
       ],
       "difficulty": "hard",
       "added_at": "2026-12-14"
+    },
+    {
+      "slug": "find-all-groups-of-farmland",
+      "leetcode_id": 1992,
+      "title_en": "Find All Groups of Farmland",
+      "pattern": [
+        "array",
+        "dfs",
+        "bfs"
+      ],
+      "difficulty": "medium",
+      "added_at": "2026-12-15"
     }
   ]
 }

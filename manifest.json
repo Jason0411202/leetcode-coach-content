@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T00:11:32Z",
+  "updated_at": "2026-12-16T00:12:27Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -549,6 +549,17 @@
       ],
       "difficulty": "medium",
       "added_at": "2026-12-15"
+    },
+    {
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "leetcode_id": 3738,
+      "title_en": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "pattern": [
+        "array",
+        "dp"
+      ],
+      "difficulty": "medium",
+      "added_at": "2026-12-16"
     }
   ]
 }

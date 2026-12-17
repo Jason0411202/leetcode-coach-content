@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T00:12:27Z",
+  "updated_at": "2026-12-17T00:12:07Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -560,6 +560,17 @@
       ],
       "difficulty": "medium",
       "added_at": "2026-12-16"
+    },
+    {
+      "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "leetcode_id": 3872,
+      "title_en": "Longest Arithmetic Sequence After Changing At Most One Element",
+      "pattern": [
+        "array",
+        "dp"
+      ],
+      "difficulty": "medium",
+      "added_at": "2026-12-17"
     }
   ]
 }

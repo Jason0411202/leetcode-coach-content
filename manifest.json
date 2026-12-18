@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T00:12:07Z",
+  "updated_at": "2026-12-18T00:11:38Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -571,6 +571,17 @@
       ],
       "difficulty": "medium",
       "added_at": "2026-12-17"
+    },
+    {
+      "slug": "minimum-cost-to-divide-array-into-subarrays",
+      "leetcode_id": 3500,
+      "title_en": "Minimum Cost to Divide Array Into Subarrays",
+      "pattern": [
+        "array",
+        "dp"
+      ],
+      "difficulty": "hard",
+      "added_at": "2026-12-18"
     }
   ]
 }

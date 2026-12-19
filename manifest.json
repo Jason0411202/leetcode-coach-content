@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T00:11:38Z",
+  "updated_at": "2026-12-19T00:11:34Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -582,6 +582,18 @@
       ],
       "difficulty": "hard",
       "added_at": "2026-12-18"
+    },
+    {
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "leetcode_id": 1961,
+      "title_en": "Check If String Is a Prefix of Array",
+      "pattern": [
+        "array",
+        "two-pointers",
+        "string"
+      ],
+      "difficulty": "easy",
+      "added_at": "2026-12-19"
     }
   ]
 }

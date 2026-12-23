@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:11:31Z",
+  "updated_at": "2026-12-23T00:11:33Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -628,6 +628,18 @@
       ],
       "difficulty": "easy",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "total-appeal-of-a-string",
+      "leetcode_id": 2262,
+      "title_en": "Total Appeal of A String",
+      "pattern": [
+        "hash-map",
+        "string",
+        "dp"
+      ],
+      "difficulty": "hard",
+      "added_at": "2026-12-23"
     }
   ]
 }

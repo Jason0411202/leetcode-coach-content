@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T00:11:33Z",
+  "updated_at": "2026-12-24T00:11:42Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -640,6 +640,16 @@
       ],
       "difficulty": "hard",
       "added_at": "2026-12-23"
+    },
+    {
+      "slug": "bulb-switcher",
+      "leetcode_id": 319,
+      "title_en": "Bulb Switcher",
+      "pattern": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "added_at": "2026-12-24"
     }
   ]
 }

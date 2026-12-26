@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T00:12:00Z",
+  "updated_at": "2026-12-26T00:11:30Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -663,6 +663,17 @@
       ],
       "difficulty": "medium",
       "added_at": "2026-12-25"
+    },
+    {
+      "slug": "toggle-light-bulbs",
+      "leetcode_id": 3842,
+      "title_en": "Toggle Light Bulbs",
+      "pattern": [
+        "array",
+        "hash-map"
+      ],
+      "difficulty": "easy",
+      "added_at": "2026-12-26"
     }
   ]
 }

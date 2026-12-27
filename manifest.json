@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:11:30Z",
+  "updated_at": "2026-12-27T00:11:30Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -674,6 +674,17 @@
       ],
       "difficulty": "easy",
       "added_at": "2026-12-26"
+    },
+    {
+      "slug": "traffic-signal-color",
+      "leetcode_id": 3894,
+      "title_en": "Traffic Signal Color",
+      "pattern": [
+        "math",
+        "string"
+      ],
+      "difficulty": "easy",
+      "added_at": "2026-12-27"
     }
   ]
 }

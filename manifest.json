@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T00:12:18Z",
+  "updated_at": "2026-12-29T00:11:48Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -695,6 +695,19 @@
       ],
       "difficulty": "medium",
       "added_at": "2026-12-28"
+    },
+    {
+      "slug": "maximum-profit-from-valid-topological-order-in-dag",
+      "leetcode_id": 3530,
+      "title_en": "Maximum Profit from Valid Topological Order in DAG",
+      "pattern": [
+        "array",
+        "dp",
+        "bit-manipulation",
+        "graph"
+      ],
+      "difficulty": "hard",
+      "added_at": "2026-12-29"
     }
   ]
 }

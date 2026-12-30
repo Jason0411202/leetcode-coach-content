@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T00:11:48Z",
+  "updated_at": "2026-12-30T00:11:48Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -708,6 +708,18 @@
       ],
       "difficulty": "hard",
       "added_at": "2026-12-29"
+    },
+    {
+      "slug": "kth-distinct-string-in-an-array",
+      "leetcode_id": 2053,
+      "title_en": "Kth Distinct String in an Array",
+      "pattern": [
+        "array",
+        "hash-map",
+        "string"
+      ],
+      "difficulty": "easy",
+      "added_at": "2026-12-30"
     }
   ]
 }

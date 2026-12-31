@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T00:11:48Z",
+  "updated_at": "2026-12-31T00:12:21Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -720,6 +720,16 @@
       ],
       "difficulty": "easy",
       "added_at": "2026-12-30"
+    },
+    {
+      "slug": "find-center-of-star-graph",
+      "leetcode_id": 1791,
+      "title_en": "Find Center of Star Graph",
+      "pattern": [
+        "graph"
+      ],
+      "difficulty": "easy",
+      "added_at": "2026-12-31"
     }
   ]
 }

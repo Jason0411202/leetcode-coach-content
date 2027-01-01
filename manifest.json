@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T00:12:21Z",
+  "updated_at": "2027-01-01T00:11:53Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -730,6 +730,16 @@
       ],
       "difficulty": "easy",
       "added_at": "2026-12-31"
+    },
+    {
+      "slug": "first-bad-version",
+      "leetcode_id": 278,
+      "title_en": "First Bad Version",
+      "pattern": [
+        "binary-search"
+      ],
+      "difficulty": "easy",
+      "added_at": "2027-01-01"
     }
   ]
 }

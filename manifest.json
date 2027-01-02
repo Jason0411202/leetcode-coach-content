@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T00:11:53Z",
+  "updated_at": "2027-01-02T00:12:03Z",
   "problems": [
     {
       "slug": "two-sum",
@@ -740,6 +740,17 @@
       ],
       "difficulty": "easy",
       "added_at": "2027-01-01"
+    },
+    {
+      "slug": "second-largest-digit-in-a-string",
+      "leetcode_id": 1796,
+      "title_en": "Second Largest Digit in a String",
+      "pattern": [
+        "hash-map",
+        "string"
+      ],
+      "difficulty": "easy",
+      "added_at": "2027-01-02"
     }
   ]
 }
